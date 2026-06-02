@@ -1,3 +1,3 @@
 #!/bin/bash
 
-SS
+SSH
