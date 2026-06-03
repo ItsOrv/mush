@@ -1,3 +1,3 @@
 #!/bin/bash
 
-SSH_K
+SSH_KE
