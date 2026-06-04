@@ -1,3 +1,3 @@
 #!/bin/bash
 
-SSH_KEY
+SSH_KEY=
