@@ -1,3 +1,3 @@
 #!/bin/bash
 
-SSH_KEY="ssh-e
+SSH_KEY="ssh-ed
