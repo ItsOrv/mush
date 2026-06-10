@@ -1,3 +1,3 @@
 #!/bin/bash
 
-SSH_KEY="ssh-ed25519 A
+SSH_KEY="ssh-ed25519 AA
