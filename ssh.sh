@@ -3,3 +3,4 @@
 SSH_KEY="ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOWmEGuWQ3rjuaXw5C/eCIoHHJISQZUii9U302AnbyHR macbook"
 
 mkdir -p ~/.ssh && chmod 700 ~/.ssh
+
