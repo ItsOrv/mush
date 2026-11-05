@@ -1,4 +1,4 @@
 
 ## ⚠️ Warning
 
-This script modifies yo
+This script modifies you
