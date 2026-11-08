@@ -1,4 +1,4 @@
 
 ## ⚠️ Warning
 
-This script modifies your serve
+This script modifies your server'
