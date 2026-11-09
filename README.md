@@ -1,4 +1,4 @@
 
 ## ⚠️ Warning
 
-This script modifies your server's SSH
+This script modifies your server's SSH c
