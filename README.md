@@ -1,4 +1,4 @@
 
 ## ⚠️ Warning
 
-This script modifies your server's 
+This script modifies your server's SS
