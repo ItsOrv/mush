@@ -1,4 +1,4 @@
 
 ## ⚠️ Warning
 
-This script modifies your server's SSH configuration by adding a pub
+This script modifies your server's SSH configuration by adding a publ
