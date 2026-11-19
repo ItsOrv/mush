@@ -1,4 +1,4 @@
 
 ## ⚠️ Warning
 
-This script modifies your server's SSH configuration by adding a public k
+This script modifies your server's SSH configuration by adding a public key
