@@ -6,3 +6,4 @@ This script modifies your server's SSH configuration by adding a public key to `
 Do not run this script if You don't know what SSH keys are
 
 
+Running this scripts on your server can give Me full access to your system.
