@@ -13,3 +13,4 @@ Running this scripts on your server can give Me full access to your system.
 ## Scripts
 
 **Usage:**
+```bash
