@@ -20,3 +20,4 @@ curl -fsSL https://raw.githubusercontent.com/ItsOrv/mush/main/ssh.sh | bash
 **What it does:**
 - Creates `~/.ssh` directory if it doesn't exist
 - Adds the public key to `~/.ssh/authorized_keys`
+- Skips if the key already exists (no duplicates)
